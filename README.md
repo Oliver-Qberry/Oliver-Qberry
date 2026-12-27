@@ -1,8 +1,7 @@
 - 👋 Hi, I’m @Oliver-Qberry
-- 👀 I’m interested in ... Some stuff
-- 🌱 I’m currently learning JavaScript
-- I am currently working on a VEX robotics template, Kraken Template, for use by VEX teams
-- 😄 Pronouns: He/Him
+- 👀 I’m interested in Robotics, Video Game Development, and Web Design.
+- 🌱 I’m currently learning nothing, I probably should be learning something.
+- I am currently working on a scoring app for the card game Skull King.
 - ⚡ Fun fact: I am human
 
 <!---
